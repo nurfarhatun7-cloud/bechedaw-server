@@ -1,0 +1,13 @@
+import "dotenv/config";
+
+export const env = {
+  port: Number(process.env.PORT) || 5000,
+  mongoUri: process.env.MONGODB_URI ?? "",
+  dbName: process.env.DB_NAME ?? "bechedaw",
+  clientUrl: process.env.CLIENT_URL ?? "http://localhost:3000",
+  serverUrl: process.env.SERVER_URL ?? "http://localhost:5000",
+  sslStoreId: process.env.SSL_STORE_ID ?? "",
+  sslPassword: process.env.SSL_STORE_PASSWORD ?? "",
+  geminiKey: process.env.GEMINI_API_KEY ?? "",
+  geminiModel: process.env.GEMINI_MODEL ?? "gemini-3.8-flash",
+};
